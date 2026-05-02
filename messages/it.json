@@ -1,0 +1,236 @@
+{
+  "nav": {
+    "menu": "Menù",
+    "gallery": "Galleria",
+    "reviews": "Recensioni",
+    "location": "Trovaci",
+    "reserve": "Prenota un tavolo",
+    "toggleLang": "EN"
+  },
+  "hero": {
+    "headline": "La passione del caffè,\ndeclinata in ogni sorso",
+    "subhead": "A due passi dalla Scalinata di Spagna e dalla Fontana di Trevi — quattro indirizzi nel cuore di Roma",
+    "cta_reserve": "Prenota un tavolo",
+    "cta_menu": "Scopri il menù"
+  },
+  "about": {
+    "label": "Chi siamo",
+    "title": "Nati dall'amore per il caffè in tutte le sue forme",
+    "p1": "La Trecaffè nasce dall'amore per il caffè in tutte le sue forme. Un espresso al bancone per ricaricarsi, un Chemex filtrato al tavolo per rilassarsi, un macinato moka per la colazione in famiglia: la passione del caffè declinata nei diversi modi di bere e per i diversi momenti della giornata.",
+    "p2": "La nostra missione è accompagnare il nostro cliente nell'incredibile mondo del caffè e dei suoi gustosi abbinamenti culinari. Dal chicco alla tazza, ogni estrazione racconta una storia di qualità, cura e rispetto per la materia prima.",
+    "p3": "Quattro indirizzi a Roma — da Piazza di Spagna ai Musei Vaticani, da Piazza Augusto Imperatore a Portuense — per portare la cultura del caffè artigianale in ogni angolo della città."
+  },
+  "concept": {
+    "label": "Il nostro metodo",
+    "title": "Tre modi di vivere il caffè",
+    "items": [
+      {
+        "name": "Espresso al bancone",
+        "desc": "La carica di energia in un gesto. Rapido, intenso, autentico. Il rito italiano per eccellenza."
+      },
+      {
+        "name": "Chemex filtrato",
+        "desc": "Per chi vuole prendersi il tempo. Estrazione lenta, aromi puliti, un momento di vera pausa al tavolo."
+      },
+      {
+        "name": "Macinato moka",
+        "desc": "Il caffè di casa, quello che profuma le mattine in famiglia. I nostri blend selezionati per la tua moka."
+      }
+    ]
+  },
+  "menu": {
+    "label": "Il menù",
+    "title": "Caffè e abbinamenti culinari",
+    "tabs": {
+      "brunch": "Brunch",
+      "pastapizza": "Pasta & Pizza",
+      "insalate": "Insalate",
+      "burgers": "Best in Town",
+      "dolci": "Dolci",
+      "bevande": "Bevande"
+    },
+    "items": {
+      "brunch": [
+        { "name": "Sunny", "desc": "Avocado toast + uova al tegamino + insalatina + pancakes con banana e sciroppo d'acero + bevanda a scelta + caffè americano", "price": "€ 18,00" },
+        { "name": "Roman", "desc": "Uova alla Benedict con salsa alla carbonara su avocado toast e bacon croccante + insalatina + martingale italiano + bibita o bevanda + caffè americano", "price": "€ 18,00" },
+        { "name": "Crispy", "desc": "Uova strapazzate + pancetta croccante + pane e burro + insalatina + pasticceria + scegli la tua bevanda + caffè americano", "price": "€ 18,00" }
+      ],
+      "pastapizza": [
+        { "name": "Fettuccine al Ragù", "desc": "Fettuccine al ragù di manzo", "price": "€ 13,00" },
+        { "name": "Carbonara", "desc": "Spaghetti, uova, pecorino, guanciale croccante e pepe nero", "price": "€ 14,00" },
+        { "name": "Amatriciana", "desc": "Mezze maniche, salsa di pomodoro, pecorino e guanciale croccante", "price": "€ 14,00" },
+        { "name": "Gnocchi e Bufala", "desc": "Gnocchi al pomodorino fresco, bufala affumicata e basilico fresco", "price": "€ 13,00" },
+        { "name": "Margherita", "desc": "Salsa di pomodoro, mozzarella e basilico", "price": "€ 9,00" },
+        { "name": "Hot & Smoky", "desc": "Salsa di pomodoro, mozzarella affumicata e salame piccante", "price": "€ 11,00" },
+        { "name": "Boscaiola", "desc": "Mozzarella, salsiccia e funghi", "price": "€ 10,50" },
+        { "name": "Crudo e Parmigiano", "desc": "Prosciutto crudo, rucola e Parmigiano", "price": "€ 10,50" }
+      ],
+      "insalate": [
+        { "name": "La Greca", "desc": "Riso, lattuga iceberg, feta greca, origano, pomodorini, cetrioli e olive", "price": "€ 13,00" },
+        { "name": "Salmon Bowl", "desc": "Germogli di spinaci, mix riso e orzo, salmone affumicato, pomodorini e semi di chia", "price": "€ 14,00" },
+        { "name": "Vegan", "desc": "Mix riso e orzo, misticanza, pomodorini, avocado, noci e ribes rossi", "price": "€ 11,00" },
+        { "name": "Caesar Salad", "desc": "Insalata iceberg, pollo sfilacciato, wafer di parmigiano, crostini, bacon croccante e salsa caesar", "price": "€ 14,00" }
+      ],
+      "burgers": [
+        { "name": "Burger & Fries", "desc": "180g beef burger, lattuga, pomodoro, cheddar, bacon croccante, in pane artigianale servito con patatine fritte", "price": "€ 16,00" },
+        { "name": "Cotoletta Croccante", "desc": "Croccante cotoletta di pollo panata, servita con patate fritte e insalatina", "price": "€ 15,00" }
+      ],
+      "dolci": [
+        { "name": "Apple Pie", "desc": "Tortina di mele calda con crosta di frolla, spolverata di zucchero e cannella, servita con crema", "price": "€ 6,50" },
+        { "name": "Tiramisù", "desc": "Ricetta classica con savoiardi, caffè, mascarpone e cacao in polvere", "price": "€ 6,50" },
+        { "name": "Petit Gateau & Gelato", "desc": "Tortino al cuore caldo di cioccolato servito con gelato alla crema", "price": "€ 6,50" },
+        { "name": "Semifreddo al Torroncino e Caramello Salato", "desc": "Semifreddo al torroncino servito con crumble di nocciola e caramello salato", "price": "€ 6,50" }
+      ],
+      "bevande": [
+        { "name": "Espresso", "desc": "Estrazione corta, intensa, con crema nocciola densa", "price": "€ 1,20" },
+        { "name": "Caffè Americano", "desc": "Espresso allungato con acqua calda", "price": "€ 2,50" },
+        { "name": "Decaffeinato", "desc": "Tutto il sapore, senza caffeina", "price": "€ 2,20" },
+        { "name": "Shaken Iced Coffee", "desc": "Caffè americano ghiacciato e shakerato", "price": "€ 5,00" },
+        { "name": "Cappuccino Freddo", "desc": "Espresso con schiuma di latte fredda", "price": "€ 3,00" },
+        { "name": "Cappuccino Shakerato Freddo", "desc": "Cappuccino shakerato e servito freddo", "price": "€ 5,00" },
+        { "name": "Birra alla Spina — B.A.L.", "desc": "Piccola · Media · Grande", "price": "€ 4,80 / 6,80 / 12,80" },
+        { "name": "Birra alla Spina — Blank Craft", "desc": "Piccola · Media · Grande", "price": "€ 6,80 / 8,80 / 14,80" },
+        { "name": "Birra in Bottiglia 0,33 — Peroni · Menabrea · Ichnusa", "desc": "", "price": "€ 5,00" },
+        { "name": "Mimosa", "desc": "", "price": "€ 7,50" },
+        { "name": "Bellini", "desc": "", "price": "€ 7,50" },
+        { "name": "Spritz · Limoncello Spritz", "desc": "", "price": "€ 7,50" },
+        { "name": "Gin · Vodka Lemon", "desc": "", "price": "€ 7,50" },
+        { "name": "Vino al Calice", "desc": "", "price": "€ 6,80" },
+        { "name": "Acqua 0,5L · 0,75L", "desc": "", "price": "€ 2,00 / 3,00" },
+        { "name": "Bibite", "desc": "", "price": "€ 3,50" },
+        { "name": "Tè Freddo della Casa", "desc": "", "price": "€ 2,50" },
+        { "name": "Succo in Bottiglia", "desc": "", "price": "€ 3,50 / 4,00" },
+        { "name": "Spremuta d'Arancia", "desc": "Fresca", "price": "€ 5,50 / 7,40" },
+        { "name": "Spritz Analcolico", "desc": "", "price": "€ 6,50" }
+      ]
+    }
+  },
+  "gallery": {
+    "label": "Galleria",
+    "title": "Momenti da Trecaffè",
+    "images": [
+      { "alt": "Interno del caffè Trecaffè con atmosfera calda", "caption": "Il nostro angolo di Roma" },
+      { "alt": "Luce mattutina da Trecaffè Roma", "caption": "Ogni mattina racconta una storia" },
+      { "alt": "Abbinamento caffè e cibo da Trecaffè", "caption": "I sapori di Roma" },
+      { "alt": "La sala di Trecaffè", "caption": "Quattro indirizzi, un'anima" },
+      { "alt": "Espresso Trecaffè con crema nocciola densa", "caption": "L'espresso che cambia le mattine" },
+      { "alt": "Scena del caffè Trecaffè", "caption": "Dove Roma incontra il caffè" },
+      { "alt": "Pasticceria fresca da Trecaffè", "caption": "Fatti a mano ogni mattina" },
+      { "alt": "Preparazione del caffè da Trecaffè", "caption": "Ogni tazza è una piccola opera" },
+      { "alt": "Selezione di piatti da Trecaffè", "caption": "Tre modi di vivere il caffè" },
+      { "alt": "Barista al lavoro da Trecaffè", "caption": "Passione in ogni gesto" },
+      { "alt": "Dettaglio interno di Trecaffè", "caption": "Realizzato con cura artigianale" },
+      { "alt": "Trecaffè Roma — Via dei Due Macelli", "caption": "Dal chicco alla tazza" }
+    ]
+  },
+  "reviews": {
+    "label": "Recensioni",
+    "title": "Cosa dicono di noi",
+    "badge_rating": "4.6",
+    "badge_count": "5.616 recensioni",
+    "badge_link": "Leggi su Google Maps",
+    "items": [
+      {
+        "text": "Posto meraviglioso per guardare la gente passare, atmosfera bellissima e servizio impeccabile. Il caffè è tra i migliori che abbia assaggiato a Roma.",
+        "author": "Emma L.",
+        "origin": "Londra"
+      },
+      {
+        "text": "Abbiamo fatto colazione qui ogni mattina per tutta la settimana. Il cornetto con crema è leggendario, e il cappuccino è esattamente quello che il cappuccino dovrebbe essere.",
+        "author": "Marco T.",
+        "origin": "Milano"
+      },
+      {
+        "text": "In una zona piena di trappole per turisti, Trecaffè è un'oasi. Prezzi onesti, personale gentile, caffè eccellente. Ci torneremo sicuramente.",
+        "author": "Sophie K.",
+        "origin": "Parigi"
+      },
+      {
+        "text": "La posizione vicino alla Fontana di Trevi lo rende ideale come punto di partenza mattutino. Ma il caffè sarebbe straordinario ovunque si trovasse.",
+        "author": "James R.",
+        "origin": "New York"
+      },
+      {
+        "text": "Il tiramisù preparato con il loro espresso è la cosa migliore che abbia mangiato in questo viaggio. Un piccolo posto con un'anima grande.",
+        "author": "Giulia M.",
+        "origin": "Roma"
+      }
+    ]
+  },
+  "reservation": {
+    "label": "Prenota",
+    "title": "Prenota un tavolo",
+    "subtitle": "Riserva il tuo momento a Trecaffè. Due opzioni, stessa cura.",
+    "google_cta": "Prenota su Google",
+    "form_link": "oppure scrivici direttamente",
+    "modal_title": "Richiedi una prenotazione",
+    "modal_subtitle": "Ti risponderemo entro poche ore per confermare.",
+    "form": {
+      "name": "Nome e cognome",
+      "email": "Email",
+      "phone": "Telefono",
+      "party": "Numero di persone",
+      "date": "Data",
+      "time": "Orario",
+      "note": "Note (opzionale)",
+      "note_placeholder": "Allergie, occasioni speciali, preferenze sul tavolo…",
+      "submit": "Invia richiesta",
+      "submitting": "Invio in corso…",
+      "success_title": "Richiesta inviata!",
+      "success_body": "Abbiamo ricevuto la tua prenotazione. Ti contatteremo presto per confermare.",
+      "errors": {
+        "name_required": "Il nome è obbligatorio",
+        "email_invalid": "Email non valida",
+        "phone_required": "Il telefono è obbligatorio",
+        "date_required": "La data è obbligatoria",
+        "time_required": "L'orario è obbligatorio"
+      }
+    }
+  },
+  "location": {
+    "label": "Trovaci",
+    "title": "Quattro indirizzi a Roma",
+    "near": "A due passi dalla Scalinata di Spagna e dalla Fontana di Trevi",
+    "services": "Consumazione in loco · Asporto · Consegna",
+    "email_label": "Email",
+    "email": "info@trecaffe.it",
+    "locations": [
+      {
+        "name": "Piazza di Spagna",
+        "address": "Via dei Due Macelli, 107\n00187 Roma",
+        "phone": "+39 06 679 0741",
+        "hours": "Tutti i giorni fino alle 21:00",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=Via+dei+Due+Macelli+107+Roma+Italy"
+      },
+      {
+        "name": "Musei Vaticani",
+        "address": "Via Leone IV, 10\n00192 Roma",
+        "phone": "+39 06 3972 3466",
+        "hours": "Tutti i giorni fino alle 21:00",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=Via+Leone+IV+10+Roma+Italy"
+      },
+      {
+        "name": "Piazza Augusto Imperatore",
+        "address": "Largo Monte d'Oro, 91\n00186 Roma",
+        "phone": "+39 06 6813 6780",
+        "hours": "Tutti i giorni fino alle 21:00",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=Largo+Monte+d+Oro+91+Roma+Italy"
+      },
+      {
+        "name": "Portuense",
+        "address": "Via Mengarini, 40\n00149 Roma",
+        "phone": "+39 06 9193 4766",
+        "hours": "Tutti i giorni fino alle 21:00",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=Via+Mengarini+40+Roma+Italy"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "La passione del caffè in tutte le sue forme — quattro indirizzi a Roma",
+    "address": "Via dei Due Macelli, 107 — 00187 Roma",
+    "phone": "+39 06 679 0741",
+    "email": "info@trecaffe.it",
+    "rights": "© 2026 TreCaffè s.r.l. Tutti i diritti riservati.",
+    "credit": "Sito realizzato con cura artigianale"
+  }
+}

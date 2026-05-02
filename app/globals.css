@@ -1,0 +1,159 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 33 53% 93%;
+    --foreground: 15 28% 12%;
+    --card: 33 40% 88%;
+    --card-foreground: 15 28% 12%;
+    --popover: 33 53% 93%;
+    --popover-foreground: 15 28% 12%;
+    --primary: 16 62% 44%;
+    --primary-foreground: 33 53% 97%;
+    --secondary: 33 35% 80%;
+    --secondary-foreground: 15 28% 12%;
+    --muted: 33 30% 85%;
+    --muted-foreground: 15 20% 35%;
+    --accent: 38 48% 44%;
+    --accent-foreground: 33 53% 97%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 33 30% 75%;
+    --input: 33 30% 78%;
+    --ring: 16 62% 44%;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  html {
+    /* Lenis handles smooth scroll; disable native */
+    scroll-behavior: auto;
+  }
+
+  body {
+    @apply bg-cream text-espresso font-body antialiased;
+    font-feature-settings: "tnum" 1;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+
+  ::selection {
+    @apply bg-terracotta/20 text-espresso;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-terracotta;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { @apply bg-crema; }
+  ::-webkit-scrollbar-thumb { @apply bg-brass/40 rounded-full; }
+}
+
+/* ─── Grain / film noise overlay ─────────────────────────────────── */
+.grain-layer {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='1'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-size: 200px 200px;
+  opacity: 0.045;
+  mix-blend-mode: overlay;
+  animation: grain-shift 0.6s steps(1) infinite;
+}
+
+@keyframes grain-shift {
+  0%   { background-position: 0% 0%; }
+  10%  { background-position: -5% -10%; }
+  20%  { background-position: -15% 5%; }
+  30%  { background-position: 7% -25%; }
+  40%  { background-position: -5% 25%; }
+  50%  { background-position: -15% 10%; }
+  60%  { background-position: 15% 0%; }
+  70%  { background-position: 0% 15%; }
+  80%  { background-position: 3% 35%; }
+  90%  { background-position: -10% 10%; }
+  100% { background-position: 0% 5%; }
+}
+
+/* ─── Scroll line animation ──────────────────────────────────────── */
+@keyframes scroll-line {
+  0%   { transform: translateY(-100%); opacity: 0; }
+  20%  { opacity: 1; }
+  80%  { opacity: 1; }
+  100% { transform: translateY(300%); opacity: 0; }
+}
+
+.animate-scroll-line {
+  animation: scroll-line 2s ease-in-out infinite;
+}
+
+/* ─── Utilities ──────────────────────────────────────────────────── */
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+
+  .section-padding { @apply py-16 md:py-24 lg:py-32; }
+
+  .container-content {
+    @apply mx-auto max-w-content px-5 md:px-12 lg:px-16;
+  }
+
+  .brass-divider { @apply h-px w-16 bg-brass/40; }
+
+  .label-tag {
+    @apply inline-flex items-center gap-2 text-xs tracking-[0.2em] uppercase font-body text-brass;
+  }
+
+  /* Hide scrollbar while keeping functionality */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ─── Typography extras ──────────────────────────────────────────── */
+.font-display em,
+.font-display i { font-style: italic; }
+
+/* ─── Section reveal: used on all below-hero sections ───────────── */
+.section-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.section-reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── Marquee ────────────────────────────────────────────────────── */
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-33.333%); }
+}
+
+/* ─── Reduced motion ─────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .grain-layer { animation: none !important; }
+}

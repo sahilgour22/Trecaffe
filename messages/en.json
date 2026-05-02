@@ -1,0 +1,236 @@
+{
+  "nav": {
+    "menu": "Menu",
+    "gallery": "Gallery",
+    "reviews": "Reviews",
+    "location": "Find Us",
+    "reserve": "Reserve a Table",
+    "toggleLang": "IT"
+  },
+  "hero": {
+    "headline": "The passion for coffee,\nin every single sip",
+    "subhead": "Steps from the Spanish Steps and the Trevi Fountain — four addresses in the heart of Rome",
+    "cta_reserve": "Reserve a Table",
+    "cta_menu": "Explore the Menu"
+  },
+  "about": {
+    "label": "Who we are",
+    "title": "Born from a love of coffee in all its forms",
+    "p1": "Trecaffè was born from a love of coffee in all its forms. An espresso at the counter to recharge, a Chemex filter brew at the table to unwind, a moka grind for the family breakfast: coffee passion expressed through different drinking styles for every moment of the day.",
+    "p2": "Our mission is to guide our guests through the incredible world of coffee and its delicious culinary pairings. From bean to cup, every extraction tells a story of quality, care, and deep respect for the raw ingredient.",
+    "p3": "Four addresses in Rome — from Piazza di Spagna to the Vatican Museums, from Piazza Augusto Imperatore to Portuense — bringing artisan coffee culture to every corner of the city."
+  },
+  "concept": {
+    "label": "Our method",
+    "title": "Three ways to experience coffee",
+    "items": [
+      {
+        "name": "Espresso at the counter",
+        "desc": "Energy in a gesture. Fast, intense, authentic. The Italian ritual, par excellence."
+      },
+      {
+        "name": "Chemex filter brew",
+        "desc": "For those who take their time. Slow extraction, clean aromas, a real pause at the table."
+      },
+      {
+        "name": "Moka grind",
+        "desc": "Home coffee, the kind that fills the kitchen on a family morning. Our selected blends for your moka."
+      }
+    ]
+  },
+  "menu": {
+    "label": "The menu",
+    "title": "Coffee and culinary pairings",
+    "tabs": {
+      "brunch": "Brunch",
+      "pastapizza": "Pasta & Pizza",
+      "insalate": "Salads",
+      "burgers": "Best in Town",
+      "dolci": "Desserts",
+      "bevande": "Beverages"
+    },
+    "items": {
+      "brunch": [
+        { "name": "Sunny", "desc": "Avocado toast with sunny side eggs, mixed salad, pancakes with banana & maple syrup, pick a drink & American coffee", "price": "€ 18,00" },
+        { "name": "Roman", "desc": "Eggs Benedict with carbonara sauce on avocado toast & crispy bacon, salad aside, soft drink or beer & American coffee", "price": "€ 18,00" },
+        { "name": "Crispy", "desc": "Scrambled eggs & crispy bacon, bread & butter, salad aside, pastry, choose your drink & American coffee", "price": "€ 18,00" }
+      ],
+      "pastapizza": [
+        { "name": "Fettuccine & Ragout", "desc": "Fettuccine with beef ragout", "price": "€ 13,00" },
+        { "name": "Pasta Carbonara", "desc": "Spaghetti, eggs, Pecorino cheese, crispy guanciale 'bacon' and black pepper", "price": "€ 14,00" },
+        { "name": "Pasta Amatriciana", "desc": "Pasta, tomato sauce, Pecorino cheese and crispy guanciale bacon", "price": "€ 14,00" },
+        { "name": "Gnocchi e Bufala", "desc": "Gnocchi with fresh tomato sauce, smoked buffalo mozzarella & basil", "price": "€ 13,00" },
+        { "name": "Margherita", "desc": "Tomato, mozzarella cheese and basil", "price": "€ 9,00" },
+        { "name": "Hot & Smoky", "desc": "Tomato, smoked mozzarella & spicy salami", "price": "€ 11,00" },
+        { "name": "Sausage & Mushroom", "desc": "Mozzarella, sausage & mushrooms", "price": "€ 10,50" },
+        { "name": "Ham & Parmesan", "desc": "Italian prosciutto ham, rocket leaves & Parmigiano cheese flakes", "price": "€ 10,50" }
+      ],
+      "insalate": [
+        { "name": "The Greek", "desc": "Rice, lettuce, feta cheese, oregano, cherry tomatoes, cucumber & olives", "price": "€ 13,00" },
+        { "name": "Salmon Bowl", "desc": "Spinach sprouts, rice and barley mix, smoked salmon, cherry tomatoes and chia seeds", "price": "€ 14,00" },
+        { "name": "Vegan", "desc": "Rice & barley mix, mixed greens, cherry tomatoes, avocado, walnuts and red currants", "price": "€ 11,00" },
+        { "name": "Caesar Salad", "desc": "Iceberg lettuce, pulled chicken, parmesan flakes, bread croutons, crispy bacon & Caesar sauce", "price": "€ 14,00" }
+      ],
+      "burgers": [
+        { "name": "Burger & Fries", "desc": "180g beef burger selection, lettuce, tomato, cheddar, crispy bacon, bun bread served with fries", "price": "€ 16,00" },
+        { "name": "Breaded Chicken Cutlet", "desc": "Crispy breaded chicken fillet served with fries & salad", "price": "€ 15,00" }
+      ],
+      "dolci": [
+        { "name": "Apple Pie", "desc": "Warm apple tart with shortcrust pastry, lightly sugar and cinnamon coated, served with custard", "price": "€ 6,50" },
+        { "name": "Tiramisù", "desc": "Classic recipe with lady fingers biscuits, coffee, mascarpone and cocoa powder", "price": "€ 6,50" },
+        { "name": "Petit Gateau & Gelato", "desc": "Petit Gateau served with vanilla ice cream", "price": "€ 6,50" },
+        { "name": "Nougat Semifreddo & Salted Caramel", "desc": "Nougat semifreddo served with hazelnut crumble and salted caramel", "price": "€ 6,50" }
+      ],
+      "bevande": [
+        { "name": "Espresso", "desc": "Short, intense, with dense hazelnut crema", "price": "€ 1,00" },
+        { "name": "Americano", "desc": "Espresso lengthened with hot water", "price": "€ 2,50" },
+        { "name": "Decaf", "desc": "Full flavour, caffeine free", "price": "€ 2,20" },
+        { "name": "Shaken Iced Americano", "desc": "Cold shaken espresso served over ice", "price": "€ 5,00" },
+        { "name": "Cold Cappuccino", "desc": "Espresso with cold milk foam", "price": "€ 3,00" },
+        { "name": "Shaken Iced Cappuccino", "desc": "Shaken cappuccino, served cold", "price": "€ 5,00" },
+        { "name": "Draft Beer — B.A.L.", "desc": "Small · Medium · Large", "price": "€ 4,80 / 6,80 / 12,80" },
+        { "name": "Draft Beer — Blank Craft", "desc": "Small · Medium · Large", "price": "€ 6,80 / 8,80 / 14,80" },
+        { "name": "Bottled Beer 0,33 — Peroni · Menabrea · Ichnusa", "desc": "", "price": "€ 5,00" },
+        { "name": "Mimosa", "desc": "", "price": "€ 7,00" },
+        { "name": "Bellini", "desc": "", "price": "€ 7,00" },
+        { "name": "Spritz · Limoncello Spritz", "desc": "", "price": "€ 7,50" },
+        { "name": "Gin · Vodka Lemon", "desc": "", "price": "€ 7,50" },
+        { "name": "Wine by the Glass", "desc": "", "price": "€ 7,50" },
+        { "name": "Water 0.5L · 0.75L", "desc": "", "price": "€ 2,00 / 3,00" },
+        { "name": "Soft Drinks", "desc": "", "price": "€ 3,50" },
+        { "name": "Homemade Iced Tea", "desc": "", "price": "€ 2,50" },
+        { "name": "Bottled Juice", "desc": "", "price": "€ 3,50 / 4,00" },
+        { "name": "Orange Juice", "desc": "Freshly squeezed", "price": "€ 5,50 / 7,40" },
+        { "name": "Non-Alcoholic Spritz", "desc": "", "price": "€ 6,50" }
+      ]
+    }
+  },
+  "gallery": {
+    "label": "Gallery",
+    "title": "Moments at Trecaffè",
+    "images": [
+      { "alt": "Trecaffè café interior with warm atmosphere", "caption": "Our corner of Rome" },
+      { "alt": "Morning light at Trecaffè Rome", "caption": "Every morning tells a story" },
+      { "alt": "Trecaffè food and coffee pairing", "caption": "Flavours of Rome" },
+      { "alt": "Trecaffè dining room", "caption": "Four addresses, one soul" },
+      { "alt": "Espresso at Trecaffè with dense hazelnut crema", "caption": "The espresso that changes mornings" },
+      { "alt": "Trecaffè café scene", "caption": "Where Rome meets coffee" },
+      { "alt": "Fresh pastries at Trecaffè", "caption": "Made by hand every morning" },
+      { "alt": "Coffee preparation at Trecaffè", "caption": "Every cup is a small masterpiece" },
+      { "alt": "Trecaffè selection of dishes", "caption": "Three ways to experience coffee" },
+      { "alt": "Barista at work at Trecaffè", "caption": "Passion in every gesture" },
+      { "alt": "Trecaffè interior detail", "caption": "Crafted with care" },
+      { "alt": "Trecaffè Rome — Via dei Due Macelli", "caption": "From bean to cup" }
+    ]
+  },
+  "reviews": {
+    "label": "Reviews",
+    "title": "What people say",
+    "badge_rating": "4.6",
+    "badge_count": "5,616 reviews",
+    "badge_link": "Read on Google Maps",
+    "items": [
+      {
+        "text": "Lovely place for people watching, lovely atmosphere and great service. The coffee is among the best I've had in Rome.",
+        "author": "Emma L.",
+        "origin": "London"
+      },
+      {
+        "text": "We had breakfast here every morning for an entire week. The cream croissant is legendary, and the cappuccino is exactly what a cappuccino should be.",
+        "author": "Marco T.",
+        "origin": "Milan"
+      },
+      {
+        "text": "In an area full of tourist traps, Trecaffè is an oasis. Fair prices, kind staff, excellent coffee. We will definitely return.",
+        "author": "Sophie K.",
+        "origin": "Paris"
+      },
+      {
+        "text": "The location near the Trevi Fountain makes it ideal as a morning starting point. But the coffee would be extraordinary wherever it was.",
+        "author": "James R.",
+        "origin": "New York"
+      },
+      {
+        "text": "The tiramisù made with their espresso is the best thing I've eaten on this trip. A small place with a big soul.",
+        "author": "Giulia M.",
+        "origin": "Rome"
+      }
+    ]
+  },
+  "reservation": {
+    "label": "Reserve",
+    "title": "Reserve a Table",
+    "subtitle": "Reserve your moment at Trecaffè. Two options, the same care.",
+    "google_cta": "Reserve on Google",
+    "form_link": "or contact us directly",
+    "modal_title": "Request a Reservation",
+    "modal_subtitle": "We'll get back to you within a few hours to confirm.",
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "party": "Party size",
+      "date": "Date",
+      "time": "Time",
+      "note": "Notes (optional)",
+      "note_placeholder": "Allergies, special occasions, table preferences…",
+      "submit": "Send request",
+      "submitting": "Sending…",
+      "success_title": "Request sent!",
+      "success_body": "We've received your reservation request. We'll be in touch soon to confirm.",
+      "errors": {
+        "name_required": "Name is required",
+        "email_invalid": "Invalid email address",
+        "phone_required": "Phone is required",
+        "date_required": "Date is required",
+        "time_required": "Time is required"
+      }
+    }
+  },
+  "location": {
+    "label": "Find Us",
+    "title": "Four addresses in Rome",
+    "near": "Steps from the Spanish Steps and the Trevi Fountain",
+    "services": "Dine-in · Takeaway · Delivery",
+    "email_label": "Email",
+    "email": "info@trecaffe.it",
+    "locations": [
+      {
+        "name": "Piazza di Spagna",
+        "address": "Via dei Due Macelli, 107\n00187 Roma",
+        "phone": "+39 06 679 0741",
+        "hours": "Open daily until 21:00",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=Via+dei+Due+Macelli+107+Roma+Italy"
+      },
+      {
+        "name": "Vatican Museums",
+        "address": "Via Leone IV, 10\n00192 Roma",
+        "phone": "+39 06 3972 3466",
+        "hours": "Open daily until 21:00",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=Via+Leone+IV+10+Roma+Italy"
+      },
+      {
+        "name": "Piazza Augusto Imperatore",
+        "address": "Largo Monte d'Oro, 91\n00186 Roma",
+        "phone": "+39 06 6813 6780",
+        "hours": "Open daily until 21:00",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=Largo+Monte+d+Oro+91+Roma+Italy"
+      },
+      {
+        "name": "Portuense",
+        "address": "Via Mengarini, 40\n00149 Roma",
+        "phone": "+39 06 9193 4766",
+        "hours": "Open daily until 21:00",
+        "maps": "https://www.google.com/maps/dir/?api=1&destination=Via+Mengarini+40+Roma+Italy"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "The passion for coffee in all its forms — four addresses in Rome",
+    "address": "Via dei Due Macelli, 107 — 00187 Roma",
+    "phone": "+39 06 679 0741",
+    "email": "info@trecaffe.it",
+    "rights": "© 2026 TreCaffè s.r.l. All rights reserved.",
+    "credit": "Website crafted with artisan care"
+  }
+}
